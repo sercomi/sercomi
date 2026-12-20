@@ -123,7 +123,7 @@ I'm interested in Python backend engineering, applied AI and building software p
 
 ---
 
-\<details> \<summary>Versión en español\</summary>
+<details> <summary>Versión en español</summary>
 
 ## Hola, soy Sergi
 
@@ -162,4 +162,4 @@ API REST multi-tenant para la gestión colaborativa de proyectos y tareas. Inclu
 
 [LinkedIn](https://linkedin.com/in/sercomi) · [Web personal](https://sercomi.com) · [GitHub](https://github.com/sercomi)
 
-\</details>
+</details>
