@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/profile-banner.png" width="100%" alt="Sergi - Python Backend & AI Engineer">
+</p>
+
 # Hi, I'm Sergi
 
 ### Senior Python Backend & AI Engineer
